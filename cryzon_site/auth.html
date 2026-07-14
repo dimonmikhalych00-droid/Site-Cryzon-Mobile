@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вход и регистрация — Cryzon Mobile</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .auth-wrap { max-width: 420px; margin: 0 auto; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 24px; background: var(--bg-panel-raised); padding: 6px; border-radius: 10px; }
+  .tab-btn { flex: 1; background: none; border: none; color: var(--ash); font-family: var(--font-body); font-weight: 700; font-size: 14px; padding: 10px; border-radius: 8px; cursor: pointer; transition: all .15s ease; }
+  .tab-btn.active-tab { background: var(--gold); color: #1a1400; }
+  .form-error { display: none; background: rgba(122,31,31,0.25); border: 1px solid var(--kremlin-red-bright); color: #f2c9c9; padding: 10px 14px; border-radius: 8px; font-size: 13.5px; margin-bottom: 16px; }
+</style>
+</head>
+<body class="page-fade">
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Cryzon Mobile">
+      Cryzon Mobile
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="news.html">Новости</a>
+      <a href="support.html">Техподдержка</a>
+      <a href="topup.html">Пополнение</a>
+      <a href="suggestions.html">Предложения</a>
+    </div>
+    <div class="nav-cta">
+      <button class="burger" aria-label="Меню">☰</button>
+    </div>
+  </div>
+</nav>
+
+<section style="padding-top:64px">
+  <div class="container">
+    <div class="auth-wrap panel reveal">
+      <div class="tabs">
+        <button class="tab-btn active-tab" id="tabLogin">Вход</button>
+        <button class="tab-btn" id="tabRegister">Регистрация</button>
+      </div>
+
+      <form id="loginForm">
+        <div class="form-error"></div>
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" required placeholder="you@example.com">
+        <label for="loginPassword">Пароль</label>
+        <input type="password" id="loginPassword" required placeholder="••••••••">
+        <button type="submit" class="btn btn-gold btn-block">Войти</button>
+      </form>
+
+      <form id="registerForm" style="display:none">
+        <div class="form-error"></div>
+        <label for="regNickname">Игровой ник</label>
+        <input type="text" id="regNickname" required placeholder="Anatoly_Dushnilov">
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail" required placeholder="you@example.com">
+        <label for="regPassword">Пароль</label>
+        <input type="password" id="regPassword" required minlength="6" placeholder="Минимум 6 символов">
+        <button type="submit" class="btn btn-gold btn-block">Зарегистрироваться</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="text-center">© 2026 Cryzon Mobile. cryzon.mobile.offical@gmail.com</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>

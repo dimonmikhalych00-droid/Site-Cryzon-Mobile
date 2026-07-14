@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Пополнение счёта — Cryzon Mobile</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-fade">
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Cryzon Mobile">
+      Cryzon Mobile
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="news.html">Новости</a>
+      <a href="support.html">Техподдержка</a>
+      <a href="topup.html" class="active">Пополнение</a>
+      <a href="suggestions.html">Предложения</a>
+    </div>
+    <div class="nav-cta">
+      <a href="auth.html" class="btn btn-ghost">Войти</a>
+      <button class="burger" aria-label="Меню">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header style="padding:64px 0 40px" class="text-center">
+  <div class="container max-w-content mx-auto">
+    <span class="eyebrow">Донат-баланс</span>
+    <h1 style="font-size:38px">Пополнение счёта</h1>
+    <p>Введи свой игровой ник и выбери сумму — донат-валюта зачислится на аккаунт.</p>
+  </div>
+</header>
+
+<section style="padding-top:0">
+  <div class="container">
+    <div class="panel reveal max-w-content mx-auto">
+
+      <!--
+        ВАЖНО ДЛЯ РАЗРАБОТЧИКА ПРОЕКТА:
+        Эта форма пока НЕ подключена к реальной оплате - для приёма настоящих
+        денег нужен платёжный шлюз (например, ЮKassa, CloudPayments, Tinkoff Касса).
+        Это требует:
+          1. Регистрации как получателя платежей (ИП/самозанятость/юрлицо - зависит от шлюза)
+          2. Подключения их API на сервере (у большинства шлюзов есть готовые
+             инструкции и SDK)
+        Пока это просто визуальная заготовка формы.
+      -->
+      <form id="topupForm">
+        <label for="nick">Игровой ник</label>
+        <input type="text" id="nick" placeholder="Например: Anatoly_Dushnilov" required>
+
+        <label for="amount">Сумма пополнения</label>
+        <select id="amount">
+          <option value="100">100 ₽ — 100 донат-рублей</option>
+          <option value="500">500 ₽ — 550 донат-рублей (+10%)</option>
+          <option value="1000">1000 ₽ — 1200 донат-рублей (+20%)</option>
+          <option value="2500">2500 ₽ — 3250 донат-рублей (+30%)</option>
+        </select>
+
+        <button type="submit" class="btn btn-gold btn-block">Перейти к оплате</button>
+        <p style="font-size:12.5px; margin-top:14px; text-align:center">
+          Оплата пока не подключена — свяжитесь с администрацией через
+          <a href="support.html" style="color:var(--gold)">центр поддержки</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="text-center">© 2026 Cryzon Mobile. cryzon.mobile.offical@gmail.com</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('topupForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Оплата ещё не подключена. Как только подключите платёжный шлюз, замените этот alert() на реальный переход к оплате.');
+  });
+</script>
+</body>
+</html>

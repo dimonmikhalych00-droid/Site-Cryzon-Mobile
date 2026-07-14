@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Личный кабинет — Cryzon Mobile</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-fade">
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Cryzon Mobile">
+      Cryzon Mobile
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Главная</a>
+      <a href="news.html">Новости</a>
+      <a href="support.html">Техподдержка</a>
+      <a href="topup.html">Пополнение</a>
+      <a href="suggestions.html">Предложения</a>
+    </div>
+    <div class="nav-cta">
+      <button id="logoutBtn" class="btn btn-ghost">Выйти</button>
+      <button class="burger" aria-label="Меню">☰</button>
+    </div>
+  </div>
+</nav>
+
+<section>
+  <div class="container">
+    <div class="panel reveal" style="max-width:640px;margin:0 auto">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:24px">
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;color:#1a1400;font-size:22px">
+          C
+        </div>
+        <div>
+          <h2 id="userNickname" style="margin:0;font-size:20px">—</h2>
+          <p id="userEmail" style="margin:0;font-size:13px">—</p>
+        </div>
+      </div>
+
+      <div class="badge" style="margin-bottom:24px">
+        <span class="dot"></span>
+        Роль: <span id="userRole">—</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-icon">🎮</div>
+          <h3 style="font-size:16px">Игровой аккаунт</h3>
+          <p style="font-size:13.5px">Статистика персонажа появится здесь после интеграции с игровым сервером.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💳</div>
+          <h3 style="font-size:16px">Донат-баланс</h3>
+          <p style="font-size:13.5px">История пополнений будет отображаться здесь.</p>
+        </div>
+      </div>
+
+      <!-- Панель для администрации / support / команды проекта - показывается только им -->
+      <div id="staffPanel" class="panel" style="display:none;margin-top:24px;background:var(--bg-panel-raised)">
+        <span class="eyebrow">Служебная панель</span>
+        <h3 style="margin-top:8px">Инструменты команды</h3>
+        <p style="font-size:13.5px">Здесь позже появятся: очередь обращений в поддержку, статистика по игрокам и другие инструменты — в зависимости от роли.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="text-center">© 2026 Cryzon Mobile. cryzon.mobile.offical@gmail.com</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script type="module" src="js/account.js"></script>
+</body>
+</html>
